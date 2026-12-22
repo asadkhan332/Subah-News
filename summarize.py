@@ -37,7 +37,7 @@ def ask_ai(prompt):
         data=json.dumps(body).encode(),
         headers={
             "Content-Type": "application/json",
-            "x-goog-api-key": os.environ["GEMINI_API_KEY"],
+                        "x-goog-api-key": os.environ["GEMINI_API_KEY"].strip(),
         },
     )
     for attempt in range(3):
