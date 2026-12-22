@@ -32,7 +32,7 @@ def parse_feed(xml_data, source, since):
         if published.tzinfo is None:
             published = published.replace(tzinfo=timezone.utc)
         if published >= since:
-                        text = (item.findtext("description") or "").strip()
+            text = (item.findtext("description") or "").strip()
             news.append({"source": source, "title": title, "link": link, "text": text})
     return news
 
