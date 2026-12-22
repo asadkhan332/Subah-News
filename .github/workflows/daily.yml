@@ -10,7 +10,7 @@ jobs:
   news:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - run: python3 summarize.py
+      - run: python3 test_checks.py
+      - run: python3 checks.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
