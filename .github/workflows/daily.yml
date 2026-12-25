@@ -2,8 +2,7 @@ name: Subah News
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 1 * * *"
+
 permissions:
   contents: write
 
